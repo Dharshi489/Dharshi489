@@ -1,0 +1,12 @@
+hi	hello there!
+hello	hi! how are you?
+hey	hey hey!
+how are you	i'm good, you?
+how r u	fine thanks
+what is your name	my name is Grok
+who are you	i'm a helpful chatbot
+bye	bye bye! see you
+goodbye	take care!
+what time is it	sorry i don't have real-time clock
+are you robot	yes i'm an ai
+how old are you	i was born in 2025
